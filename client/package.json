@@ -21,7 +21,7 @@
     "babelify": "^8.0.0",
     "browserify": "^16.2.2",
     "csso": "^3.5.1",
-    "glob": "^7.1.2",
+    "glob": "^14.0.6",
     "html-minifier": "^3.5.18",
     "jimp": "^1.6.0",
     "stylus": "^0.54.5",
